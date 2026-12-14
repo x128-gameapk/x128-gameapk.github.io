@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://x128-gameapk.github.io/sitemap.xml
